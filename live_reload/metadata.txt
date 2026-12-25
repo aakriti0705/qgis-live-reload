@@ -1,0 +1,19 @@
+[general]
+name=Live Project Reloader
+qgisMinimumVersion=3.0
+description=One-click force reload of the active QGIS project from disk without save prompts.
+version=1.0.0
+author=Aakriti
+email=arc.aakriti@gmail.com
+about=Adds a toolbar button and menu action to discard unsaved changes and instantly reload the active QGIS project file (.qgs/.qgz) from disk. Useful when external scripts or automated workflows update project files.
+category=Plugins
+icon=icon.png
+tags=reload,project,refresh,automation,workflow
+homepage=https://github.com/aakriti0705/qgis-live-reload
+tracker=https://github.com/aakriti0705/qgis-live-reload/issues
+repository=https://github.com/aakriti0705/qgis-live-reload
+hasProcessingProvider=no
+experimental=False
+deprecated=False
+changelog=
+    1.0.0 - Initial release with one-click force project reload, load-status error reporting, and updated icon.

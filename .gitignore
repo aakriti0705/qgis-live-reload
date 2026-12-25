@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Packaged QGIS plugin builds
+*.zip
+dist/
+build/
+
+# QGIS temporary / backup files
+*.qgs~
+*.qgz~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
